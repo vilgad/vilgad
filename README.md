@@ -1,76 +1,55 @@
-<h1 align="center">Hi 👋, I'm Rohit Gupta</h1>
+# Hi, I'm Rohit 👋
 
- <p align="center">
-    <a href="https://github.com/vilgad"><img src="https://github.com/vilgad/vilgad/blob/main/output-onlinegiftools.gif" height="120px"/></a> 
+Backend developer building secure, well-tested REST APIs with **Java (Spring Boot)** and **Python (FastAPI)**. I like clean layered architecture, solid integration tests, and shipping things that run in Docker.
 
-  <h2 align="center"> Lets Know me 😋</h2>
-  
-  <p align="center" font>
-  <samp>
-I'm Rohit AKA Vilgad. I am a Android Developer, Frontend Developer and Springboot Developer. I love to create real world projects and network with others. Keen to collaborate with others and always up for community work
-  </samp><br><br>
-   <samp>
-     <img src="https://komarev.com/ghpvc/?username=vilgad" alt="Rohit Gupta" /> 
-    </p>
-  
-  ## 🌐 My Tech Experiences
-  - Worked as an Android And Web Intern in BAzigar India
-  - [Event Lead - Coders Evoke](https://github.com/Coders-Evoke-Community) - handle the event responsibilities in coders evoke community
-  - [Event Lead - CodeIn Community](https://codeincommunity.tech/) - handle the event responsibilities in codein community
-  - [Community Manager in Lets Build Together community]
-  - [Tech Lead in Codedu community]
-  - [JWOC Project Admin and Mentor](https://jwoc.tech/projects) - Mentor the gallery and Musgenix project in JWOC and recognized as the <strong> best mentor</strong> 
-  - [GSsOC Mentor](https://github.com/prathimacode-hub/IoT-Spot) - Mentor of Website of Iot-Spot Project
-  - [HackCLub Lead] - I am the lead of hackclub of my campus
-  - Have participated in many hackathons like <strong>hackcbs, hack the league, Google Solution challenge etc</strong>
-  <br/>
-  <div align="center">
+Open to backend developer roles (Java or Python) and AI-focused backend roles.
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=vilgad&show_icons=true&theme=tokyonight&border=true&count_private=true&title_color=64dd17&text_color=FFFFFF&icon_color=ff3d00&border_radius=15" alt="Vilgad Github Stats">
-</div>
-<br/>
+## 🛠 What I work with
 
-<h2 align="left">🧑🏽‍💻 Tech Stack</h2>
-<p align="center">
- <img alt="C++" src="https://github.com/vilgad/vilgad/blob/main/c++.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Java" src="https://github.com/vilgad/vilgad/blob/main/java.png" height="50px"/>&nbsp;&nbsp;
- <img alt="HTML5" src="https://github.com/vilgad/vilgad/blob/main/html-5.png" height="50px"/>&nbsp;&nbsp;
- <img alt="CSS3" src="https://github.com/vilgad/vilgad/blob/main/css-3.png" height="50px"/>&nbsp;&nbsp;
- <img alt="JavaScript" src="https://github.com/vilgad/vilgad/blob/main/js.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Android" src="https://github.com/vilgad/vilgad/blob/main/android.png" height="50px"/>&nbsp;&nbsp;
-  <img alt="Git" src="https://github.com/vilgad/vilgad/blob/main/git.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Kotlin" src="https://github.com/vilgad/vilgad/blob/main/Kotlin_Icon.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Bootstrap" src="https://github.com/vilgad/vilgad/blob/main/Bootstrap.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Tailwind CSS" src="https://github.com/vilgad/vilgad/blob/main/tailwind.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Springboot" src="https://github.com/vilgad/vilgad/blob/main/spring-boot-logo.png" height="50px"/>&nbsp;&nbsp;
- <img alt="ReactJS" src="https://github.com/vilgad/vilgad/blob/main/Reactjs.png" height="50px"/>&nbsp;&nbsp;
- <img alt="MySQL" src="https://github.com/vilgad/vilgad/blob/main/MySql.png" height="50px"/>&nbsp;&nbsp;
- <img alt="Postman" src="https://github.com/vilgad/vilgad/blob/main/Postman.png" height="50px"/>&nbsp;&nbsp;
-</p>
-<br/>
-<p align="center">
-  <a href="#">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vilgad&layout=compact&theme=tokyonight&title_color=64dd17&text_color=FFFFFF&border_radius=15" />
-  </a>
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-<h2 align="left">My contribution Streak !! :fire:</h2> 
-<p align="center">
-  <a href="#">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=vilgad&theme=dark&date_format=M%20j%5B%2C%20Y%5D"/>
-  </a>
-</p>
+- **Java backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, JWT, RBAC
+- **Python backend:** FastAPI, SQLAlchemy, Alembic, Pydantic
+- **AI / LLM:** RAG, LangChain, LangGraph, FAISS, Hugging Face embeddings
+- **Testing:** JUnit 5, MockMvc, Testcontainers, Pytest
+- **DevOps:** Docker, GitHub Actions, GitLab CI/CD, AWS (EC2, S3), Azure
 
-<h2 align="left">Contribution Graph</h2>
-<p align="center">
-  <a href="#">
-    <img src="https://activity-graph.herokuapp.com/graph?username=vilgad&theme=github" height="300px"/>
-  </a>
-</p>
+## 🚀 Featured projects
 
-<h2 align="left">👻 Lets Connect</h2>
-<p align="center">
-  <a target="_blank"href="https://www.linkedin.com/in/rohit-gupta-230168205/"><img src="https://github.com/vilgad/vilgad/blob/main/linkedin.gif" height="80px"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a target="_blank"href="https://twitter.com/vilgad_/"><img src="https://github.com/vilgad/vilgad/blob/main/twitter.gif" height="80px"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://vilgad.hashnode.dev/"><img src="https://github.com/vilgad/vilgad/blob/main/hashnode.png" height="70px" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-</p>
+### [GIG: Enterprise Project Management System](https://github.com/YOUR_USERNAME/GIG)
+`Java 21` `Spring Boot` `PostgreSQL` `Spring Security` `Docker`
+
+- 49 REST endpoints covering projects, tasks, Kanban boards, comments with @mentions, and reports
+- JWT authentication with role-based and ownership-based authorization
+- Asynchronous post-commit notifications (email and Telegram Bot API), iCalendar feeds, PDF reports
+- 65 integration tests with JUnit 5, MockMvc, and Testcontainers; GitHub Actions CI
+
+### [Enterprise Knowledge Assistant: RAG Document Q&A](https://github.com/YOUR_USERNAME/REPO_NAME)
+`Python` `FastAPI` `LangGraph` `FAISS` `Hugging Face`
+
+- Answers questions from PDFs with page-level source citations
+- LangGraph workflow with retrieval, relevance checking, query rewriting with retry, and fallback nodes to reduce hallucinated answers
+- Exposed through FastAPI endpoints with Pydantic validation and Swagger/OpenAPI docs
+
+## 💼 Experience
+
+- **Associate Engineer Trainee, Nagarro** (Apr 2026 – Nov 2026): Python/FastAPI full-stack training and capstone projects
+- **Software Developer Intern (Java Backend)** (Jan 2025 – Jul 2025): Spring Boot backend for a platform serving 150+ schools, with JWT + OTP auth, Razorpay webhooks, and AWS deployment
+
+## 🤝 Community
+
+Mentor at open-source programs including JWOC and GirlScript Summer of Code.
+
+## 📫 Reach me
+
+[LinkedIn](https://linkedin.com/in/its-rohit) · [Email](mailto:rohitgupta16685@gmail.com)
